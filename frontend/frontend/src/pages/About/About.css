@@ -1,0 +1,49 @@
+.about-container {
+    width: 100vw;
+    height: 100vh;
+    background: linear-gradient(100deg, #000000, #1a1a1a);
+}
+
+.about-heading {
+    font-size: 54px;
+    text-align: center;
+    padding-top: 20px;
+    color: white;
+    font-family: 'Raleway', sans-serif;
+    letter-spacing: 1px;
+}
+
+.about-main {
+    margin: auto;
+    width: 70%;
+    margin-top: 30px;
+}
+
+.about-content {
+    color: #e0e0e0;
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+.developer-info h4 {
+    color: white;
+    font-family: 'Raleway', sans-serif;
+    margin-top: 30px;
+    text-decoration: underline;
+}
+
+.about-content a,
+.developer-info a {
+    color: white;
+    text-decoration: none;
+    border-bottom: 1px solid white;
+    transition: 0.3s ease;
+}
+
+.about-content a:hover,
+.developer-info a:hover {
+    color: black;
+    background: white;
+    padding: 2px 5px;
+    border-radius: 4px;
+}

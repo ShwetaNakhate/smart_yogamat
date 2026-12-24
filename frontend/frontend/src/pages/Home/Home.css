@@ -1,0 +1,91 @@
+.home-header {
+    background: linear-gradient(100deg, #006400, #32CD32);
+    width: 100vw;
+    height: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.home-container {
+    background: black;
+}
+
+.header-btn:hover {
+    border-color: white;
+}
+
+.home-heading {
+    padding: 0px;
+    margin: 0px;
+    font-size: 44px;
+    margin-left: 30px;
+    color: white;
+    font-family: 'Kaushan Script', cursive;
+}
+
+.home-main {
+    margin: auto;
+    margin-top: -50px;
+    width: 100vw;
+    height: 100vh;    
+    background: linear-gradient(rgba(0,0,0,0.2), rgba(0, 0, 0, 0.8)), 
+                url('../../utils/images/yoga_pose.png');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 750px;
+}
+
+.description {
+    font-size: 66px;
+    color: white;
+    text-align: center;
+    margin: 0px;
+    margin-top: 10px;
+    font-family: 'Raleway', sans-serif;
+    letter-spacing: 0.5px;
+}
+
+.btn-section {
+    position: absolute;
+    left: 38vw;
+    top: 60vh;
+}
+
+.btn {
+    padding: 10px 15px;
+    margin: 10px 20px;
+    background-color: rgba(255, 255, 255, 0);
+    color: white;
+    font-size: 24px;
+    border: 4px solid #32CD32;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn:hover {
+    background: rgba(50,205,50, 0.2);
+    color: white;
+}
+
+body::-webkit-scrollbar {
+    display: none;
+}
+
+#about-btn {
+    padding: 5px 10px;
+}
+
+#about-btn:hover {
+    border-color: white;
+    background-color: white;
+    color: black;
+}
+
+#about-btn:focus {
+    box-shadow: none;
+    background: white;
+    border-color: white;
+    color: black;
+}
